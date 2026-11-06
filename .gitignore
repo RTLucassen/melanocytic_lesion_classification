@@ -1,0 +1,9 @@
+__pycache__
+classification_venv
+files
+other
+plotting
+transfer
+SPIKE
+.DS_Store
+preprocessing/conch_vision_utils.py
