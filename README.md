@@ -2,13 +2,10 @@
 
 # AI-based classification and prioritization of melanocytic skin lesions from histopathology images
 
-</div>
-
 Ruben T. Lucassen, Marjanna Romers, Pieter A. Valkema, Gerben E. Breimer, Carlos A. Torres-Cabala, Victor G. Prieto, Anne M. R. Schrader, Willeke A. M. Blokx * & Mitko Veta *
 
 *The paper is currently under review*
 
-<div align="center">
   <img width="100%" alt="Method" src=".github\overview.png">
 </div>
 
