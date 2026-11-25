@@ -18,3 +18,6 @@ The repository contains several folders:
 - `pretraining` contains the implementation of DINOv2 self-supervised pretraining and distillation of the feature extractor, as well as feature extraction with the pretrained models.
 - `training` contains the implementation of the ViT aggregation model, the logistic regression baseline, and the model training loop.
 - `evaluation` contains the scripts for inference, evaluation of individual models and the ensemble, generation of attention maps, inference timing, and the simulation experiment.
+
+## Model parameters
+The trained model parameters are available on [Hugging Face](https://huggingface.co/RTLucassen/melanocytic_lesion_classification).
