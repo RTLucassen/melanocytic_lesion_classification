@@ -4,7 +4,7 @@
 
 </div>
 
-Ruben T. Lucassen, Marjanna Romers, Pieter A. Valkema, Gerben E. Breimer, Carlos A. Torres-Cabala, Victor G. Prieto, Anne M. R. Schrader, Willeke A. M. Blokx & Mitko Veta.
+Ruben T. Lucassen, Marjanna Romers, Pieter A. Valkema, Gerben E. Breimer, Carlos A. Torres-Cabala, Victor G. Prieto, Anne M. R. Schrader, Willeke A. M. Blokx * & Mitko Veta *
 
 *The paper is currently under review*
 
